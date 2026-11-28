@@ -9,8 +9,8 @@ import ServicesPage from "./pages/ServicesPage"
 import ProjectsPage from "./pages/ProjectsPage"
 import MachineParkPage from "./pages/MachineParkPage"
 import ContactPage from "./pages/ContactPage"
-
-export const router = createBrowserRouter([
+import { createHashRouter } from "react-router"
+export const router = createHashRouter([
   {
     path: "/",
     Component: SiteLayout,
@@ -23,4 +23,6 @@ export const router = createBrowserRouter([
       { path: "kontakt", Component: ContactPage },
     ],
   },
-])
+], {
+  basename: import.meta.env.BASE_URL,
+})
