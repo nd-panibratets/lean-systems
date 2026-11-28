@@ -29,7 +29,7 @@ export function Footer() {
             >
               <img
                 className="footer-logo"
-                src="/lean-systems-logo-on-dark-hq.png"
+                src={`${import.meta.env.BASE_URL}lean-systems-logo-on-dark-hq.png`}
                 alt="LEAN SYSTEMS"
               />
             </Link>

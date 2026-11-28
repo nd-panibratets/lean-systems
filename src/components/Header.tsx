@@ -21,7 +21,8 @@ export function Header() {
     <header className="site-header">
       <div className="page-container header-inner">
         <Link className="header-brand" to="/" aria-label="LEAN SYSTEMS — home">
-          <img src="/lean-systems-logo-on-dark-hq.png" alt="LEAN SYSTEMS" />
+          <img src={`${import.meta.env.BASE_URL}lean-systems-logo-on-dark-hq.png`}
+            alt="LEAN SYSTEMS" />
         </Link>
 
         {/* Navigation */}
